@@ -40,4 +40,3 @@ Projeto acadêmico desenvolvido com HTML, CSS, JavaScript, PHP e MySQL (phpMyAdm
 - `assets/css/style.css`: visual responsivo
 - `assets/js/script.js`: interações simples
 
-Projeto acadêmico/demonstração. Não publique dados pessoais reais em repositório público.
